@@ -50,10 +50,11 @@ Commit + push sur `main`.
 ### Côté admin
 
 - Bouton **Admin** en bas à droite.
-- Login : `yassir.sabounji@wppmedia.com` / `yassir123` (modifiable dans `index.html`).
+- Comptes admin stockés dans Supabase (mots de passe chiffrés bcrypt) — voir `supabase-admins.sql`.
 - Onglet **Codes** → génère un code, copie-le, donne-le au nouvel arrivant.
 - Onglet **Classement** → vue d'ensemble de tous les passages.
 - Onglet **Questions** → ajout/édition/suppression de questions.
+- Onglet **Accès** → ajouter / retirer un admin, changer un mot de passe.
 
 ### Côté candidat
 
